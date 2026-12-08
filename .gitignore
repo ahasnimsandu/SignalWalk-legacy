@@ -1,0 +1,5 @@
+build/
+local.properties
+tools/signal-signing.jks
+.DS_Store
+*.log
